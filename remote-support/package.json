@@ -1,11 +1,11 @@
 {
   "private": true,
   "scripts": {
-    "dev": "vite",
-    "start": "react-scripts start",
+    "dev": "node init && vite",
+    "start": "node init && react-scripts start",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
-    "build": "vite build"
+    "build": "node init && vite build"
   },
   "devDependencies": {
     "@popperjs/core": "^2.11.6",
